@@ -1,0 +1,38 @@
+# CT-Vault Development Dependencies
+# Install: pip install -r requirements-dev.txt
+
+-r requirements.txt
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+pytest-xdist==3.6.1
+pytest-watch==4.2.0
+pytest-benchmark==4.0.0
+httpx==0.26.0
+
+# Code Quality
+black==24.4.0
+isort==5.13.2
+flake8==7.0.0
+flake8-docstrings==1.7.0
+flake8-bugbear==24.4.26
+mypy==1.9.0
+bandit==1.7.5
+safety==3.0.1
+
+# Pre-commit
+pre-commit==3.7.0
+
+# Type hints
+types-click==8.1.11
+types-pyyaml==6.0.12
+
+# Development
+ipython==8.23.0
+ipdb==0.13.13
+
+# Documentation
+sphinx==7.3.7
+sphinx-rtd-theme==2.0.0
